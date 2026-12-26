@@ -1,0 +1,17 @@
+# Local scratchpad / progress notes
+save_point.md
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE / OS files
+.vscode/
+.DS_Store
+Thumbs.db
